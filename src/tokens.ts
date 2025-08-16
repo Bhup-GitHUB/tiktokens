@@ -7,3 +7,8 @@ const userQuery = "hello";
 //@ts-ignore
 const tokens = enc.encode(userQuery);
 console.log(tokens);
+
+const tokens2 = [24912];
+
+const deco = enc.decode(tokens2);
+console.log(deco);
