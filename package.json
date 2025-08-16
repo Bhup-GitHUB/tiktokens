@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "js-tiktoken": "^1.0.21",
+    "tiktoken": "^1.0.22",
+    "typescript": "^5.9.2"
+  },
+  "name": "tiktokens",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsc -b && node dist/tokens.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module"
+}
